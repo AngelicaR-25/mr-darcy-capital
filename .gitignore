@@ -1,0 +1,9 @@
+node_modules
+dist
+vitrina
+.env
+.env.local
+.kiro/*
+!.kiro/steering/
+.kiro/steering/*
+!.kiro/steering/cuentas-claras.md
